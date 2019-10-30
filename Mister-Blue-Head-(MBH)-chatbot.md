@@ -1,6 +1,6 @@
 Mister Blue Head or MBH is a tiny chatbot. 
 
-It was originally meant to be able to answer questions on my CV.
+It was originally meant to be able to answer questions on my CV, and also a little inspired by the program ELIZA.
 Now it is called mister blue head. Due to the blue head character images in it. 
 (I did not want to publish my CV on github, for all to edit :O)
 
