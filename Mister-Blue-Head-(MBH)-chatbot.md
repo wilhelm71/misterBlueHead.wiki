@@ -24,4 +24,6 @@ Possible input query #5: Hoe ar you? / Matches 66%
 To add a little more realism, a level of boredom is simulated, when the same question pops up several times in a row.
 And to add a little more fun, a picture of me is attached, where you can see my face change to thinking or surprised poses, when questions make sense or not.
 
+Below you can click a link to test it out, without installing it.
+[Link](http://dustymurray.com/misterBlueHead/?input=hmmm&session=660521221)
 
